@@ -20,7 +20,7 @@ class Wsfoto
         
         if (!SELF::$instance) {
             try {
-                SELF::$instance = new \SoapClient('http://uspdigital.usp.br/wsfoto/wsdl/foto.wsdl', ['trace' => 1, 'connection_timeout' => $conn_to]);
+                SELF::$instance = new \SoapClient('https://uspdigital.usp.br/wsfoto/wsdl/foto.wsdl', ['trace' => 1, 'connection_timeout' => $conn_to]);
             } catch (\Exception $e) {
                 if (getenv('WSFOTO_DEBUG') == 1) {
                     var_dump($e);
